@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "hawa-mahal-narrator"
+version = "0.1.0"
+description = "Narrating agent for 360° virtual tour of Hawa Mahal using Gemini Pro and RAG"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "narrating_agent" }]
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.13"
+
+# Core ML/NLP/AI tools
+transformers = "^4.41.2"
+torch = "^2.3.0"
+faiss-cpu = "^1.8.0"  # Use faiss-gpu if on CUDA
+sentence-transformers = "^2.7.0"
+openai = "^1.30.1"  # Works for OpenRouter usage too
+
+# Image & video handling
+opencv-python = "^4.9.0"
+pillow = "^10.3.0"
+
+# Web & scraping
+beautifulsoup4 = "^4.12.3"
+requests = "^2.31.0"
+
+# Utilities
+tqdm = "^4.66.4"
+python-dotenv = "^1.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
